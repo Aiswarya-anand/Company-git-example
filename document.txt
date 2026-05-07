@@ -1,0 +1,5 @@
+git branch branchname - to create a new branch
+git remote add origin https://github.com/Aiswarya-anand/Company-git-example.git - this origin can be used as a alias
+origin - name of remote platform
+git switch navbar-feature - to switch the branch from master to feature branches and vice versa
+git switch -c footer-feature- to create and swutch to the branch in the single command
