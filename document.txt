@@ -3,3 +3,4 @@ git remote add origin https://github.com/Aiswarya-anand/Company-git-example.git 
 origin - name of remote platform
 git switch navbar-feature - to switch the branch from master to feature branches and vice versa
 git switch -c footer-feature- to create and swutch to the branch in the single command
+fast forward -only changes incoporated no merge conflict
